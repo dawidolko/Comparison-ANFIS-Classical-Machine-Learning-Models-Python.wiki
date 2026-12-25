@@ -38,6 +38,8 @@ streamlit run app.py
 
 The app opens on http://localhost:8501. `monitor.sh` can watch a running setup through `setup_full.log`, if you redirect the setup output there.
 
+![Home page of the Streamlit app with both problems and the ANFIS architecture](https://raw.githubusercontent.com/dawidolko/Comparison-ANFIS-Classical-Machine-Learning-Models-Python/main/docs/readme/app-home.webp)
+
 ## Pipeline without the setup script
 
 ```bash

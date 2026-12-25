@@ -34,6 +34,10 @@ Comparison-ANFIS-Classical-Machine-Learning-Models-Python/
 
 The number of rules is `n_memb ** n_input` (`_rules_count` in `train_anfis.py`). `get_membership_functions` and `to_rules_json` read the trained parameters back out.
 
+![Gaussian membership functions learned by ANFIS for six wine features, three functions per feature](https://raw.githubusercontent.com/dawidolko/Comparison-ANFIS-Classical-Machine-Learning-Models-Python/main/docs/readme/membership-wine.webp)
+
+![Accuracy and loss of ANFIS with 2 membership functions during training on all wines](https://raw.githubusercontent.com/dawidolko/Comparison-ANFIS-Classical-Machine-Learning-Models-Python/main/docs/readme/anfis-training.webp)
+
 ## Preprocessing
 
 - Wine: red and white CSVs merged with a `wine_type` column; `quality > 5` becomes class 1. For each subset (`all`, `red`, `white`) an 80/20 stratified split (seed 42), then a `StandardScaler` fitted on the training part only.

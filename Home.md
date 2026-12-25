@@ -1,5 +1,7 @@
 # ANFIS vs Classical Machine Learning
 
+![ANFIS vs Classical Machine Learning: a picture of the project above a band with its logo, its name and dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Comparison-ANFIS-Classical-Machine-Learning-Models-Python/images/banner.jpg)
+
 A university project that compares an Adaptive Neuro-Fuzzy Inference System (ANFIS) with classical models on two datasets:
 
 - **Wine Quality** (red and white combined, plus each type on its own): binary classification, quality above 5 counts as good
@@ -25,6 +27,8 @@ Concrete: 1,030 rows and 8 features in `data/concrete-strength/Concrete_Data.csv
 
 No trained models or metrics are committed (`models/` and `results/` hold only `.gitkeep`), so this wiki quotes no scores.
 
+![Histogram of the wine quality scores and the two classes, 2,384 low and 4,113 high](https://raw.githubusercontent.com/dawidolko/Comparison-ANFIS-Classical-Machine-Learning-Models-Python/main/docs/readme/wine-classes.webp)
+
 ## Features
 
 - ANFIS with 2 or 3 membership functions per input, for each dataset variant (`concrete`, `all`, `red`, `white`)
@@ -34,6 +38,8 @@ No trained models or metrics are committed (`models/` and `results/` hold only `
 - Baselines: SVC/SVR in `make_pipeline(StandardScaler(), ...)`, Random Forest classifier and regressor, and a Keras dense network for wine
 - Comparison charts and an overfitting analysis (`compare_all_models.py`)
 - Streamlit app with five sections: Home, ANFIS results, rules and history, model comparison, data analysis (labels in Polish)
+
+![Model comparison page of the Streamlit app with train and test accuracy of the five wine models](https://raw.githubusercontent.com/dawidolko/Comparison-ANFIS-Classical-Machine-Learning-Models-Python/main/docs/readme/app-comparison.webp)
 
 ## Tech stack
 
